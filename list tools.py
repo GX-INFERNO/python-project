@@ -1,0 +1,15 @@
+a=[5,5,3,6,7,4]
+a.append(68)
+print(a)
+a.extend([1,1,1,1])
+print(a)
+a.insert(1,999)
+print(a)
+a.remove(7)
+print(a)
+a.pop(4)
+print(a)
+slc=a[2:5]
+print(slc)
+a.sort()
+print(a)

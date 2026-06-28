@@ -1,0 +1,11 @@
+x=10
+y=50
+print("before")
+print(x)
+print(y)
+temp=x
+x=y
+y=temp
+print("AFTER")
+print(x)
+print(y)

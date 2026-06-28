@@ -1,0 +1,7 @@
+x=int(input("enter"))
+y=int(input("enter"))
+print("addition;",x+y)
+print("subtraction;",x-y)
+print("multiplication;",x*y)
+print("divison;",x/y)
+print("modulus;",x%y)

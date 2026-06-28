@@ -1,0 +1,13 @@
+e=tuple()
+un=tuple()
+dn=tuple()
+n=int(input("enter"))
+for i in range(n):
+    ed=input(">")
+    e=e+(ed,)
+    s=ed.split("@")
+    un=un+(s[0],)
+    dn=dn+(s[1],)
+print(e)
+print(un)
+print(dn)

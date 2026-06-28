@@ -1,0 +1,13 @@
+stack=[]
+print("empty")
+print(stack)
+stack.append('x')
+stack.append('y')
+stack.append('z')
+print('appendid')
+print(stack)
+stack.pop()
+stack.pop()
+stack.pop()
+print("EMPTY")
+print(stack)
